@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello Everyone 👋
 
-<!--
-**sopheapsovannarong/sopheapsovannarong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Sopheap Sovannarong, a Cadt student, fresh man, 🎓
+I am currently study at Cadt 🏫
+i am currently learning : Data science and Ai 🤖
+ask me about zetero, ai ethic, how ai work. 💬
 
-Here are some ideas to get you started:
+## 📚 what ai learn :
+- ✅ how to verify AI output
+- 📖 Research, Citation & Digital Ethics
+- ⚙️ How AI Works
+- ✍️ Prompt Engineering
+- ⚖️ AI Ethics & Governance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ tool i used:
+- zetoro
+- perplexity
+- notebooklm
