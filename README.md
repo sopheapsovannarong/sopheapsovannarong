@@ -1,9 +1,7 @@
-# Hello Everyone 👋
-
-I am Sopheap Sovannarong, a Cadt student, fresh man, 🎓
+# My Digital Literacy & AI Portfolio
+## About me
+I am Sopheap Sovannarong, a Cadt student, and a freshman, 🎓
 I am currently study at Cadt 🏫
-i am currently learning : Data science and Ai 🤖
-ask me about zetero, ai ethic, how ai work. 💬
 
 ## 📚 what ai learn :
 - ✅ how to verify AI output
