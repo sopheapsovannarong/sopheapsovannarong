@@ -14,3 +14,6 @@ I am currently study at Cadt 🏫
 - zetoro
 - perplexity
 - notebooklm
+
+## Contact
+A professional link only 
